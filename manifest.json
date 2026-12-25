@@ -1,10 +1,10 @@
 {
  "competencia": "202611",
- "publicadoEm": "2026-11-06",
+ "publicadoEm": "2026-12-25",
  "base": {
   "url": "https://isaiasfcabral-stack.github.io/sigtap-dados/dados/sigtap_data_202611.json",
-  "sha256": "e64cddd9045d94c6387167ad9db9213e6afa494342ce87301426ff0227caf6d7",
-  "bytes": 20514997,
+  "sha256": "e99f7275cc2a5755455009885cf9297bf1ac96aaa50fca80f271a58994feb4d1",
+  "bytes": 20515668,
   "itens": 5068
  },
  "delta": {
@@ -17,5 +17,6 @@
   "202609",
   "202610",
   "202611"
- ]
+ ],
+ "pacote": "2612231724"
 }
