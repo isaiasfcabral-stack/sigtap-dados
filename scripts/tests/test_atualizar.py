@@ -93,5 +93,27 @@ class TestManifestCoerente(unittest.TestCase):
         )
 
 
+class TestRepublicacao(unittest.TestCase):
+    """Em 23/12/2026 o DATASUS republicou 09, 10 e 11/2026 e o robô disse 'nada novo'."""
+    URL = "ftp://x/TabelaUnificada_202611_v%s.zip"
+
+    def test_mesma_competencia_com_pacote_novo(self):
+        m = {"competencia": "202611", "pacote": "2611051200"}
+        self.assertEqual(atualizar.situacao("202611", "2612231724", m), "republicada")
+
+    def test_manifest_antigo_sem_pacote(self):
+        self.assertEqual(atualizar.situacao("202611", "2612231724", {"competencia": "202611"}), "republicada")
+
+    def test_igual_e_nova(self):
+        m = {"competencia": "202611", "pacote": "2612231724"}
+        self.assertEqual(atualizar.situacao("202611", "2612231724", m), "igual")
+        self.assertEqual(atualizar.situacao("202610", "2612999999", m), "igual")
+        self.assertEqual(atualizar.situacao("202612", "2612010000", m), "nova")
+
+    def test_feed_com_duas_versoes_fica_com_a_mais_recente(self):
+        feed = (self.URL % "2612231724") + " " + (self.URL % "2611051200")
+        self.assertIn("v2612231724", atualizar.competencias_do_rss(feed)["202611"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

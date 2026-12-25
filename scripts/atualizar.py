@@ -13,6 +13,8 @@ A download.jsp continua como fonte reserva.
 
 Regras de saída (o workflow depende delas):
   - competência nova publicada ....... sai 0 e mexe nos arquivos
+  - mesma competência republicada ..... sai 0 e regera a base (o DATASUS corrige
+    a tabela sem mudar o mês; só o vAAMMDDHHMM do nome do zip muda)
   - nada novo e manifest coerente .... sai 0 sem mexer em nada
   - não deu para verificar ........... sai != 0 (o workflow fica VERMELHO de propósito)
 """
@@ -63,9 +65,28 @@ def competencias_do_rss(blob):
     """{'202609': 'ftp://...zip', ...} a partir do RSS ou do HTML da download.jsp."""
     achados = {}
     for url, comp in RE_PACOTE.findall(_texto(blob)):
-        # o feed repete o link em <link> e <guid>; a primeira ocorrência basta
-        achados.setdefault(comp, resolver_url(url))
+        # o feed repete o link em <link> e <guid>, e pode listar duas versões do
+        # mesmo mês: fica a mais recente
+        url = resolver_url(url)
+        if comp not in achados or versao_pacote(url) > versao_pacote(achados[comp]):
+            achados[comp] = url
     return achados
+
+
+def versao_pacote(nome):
+    """'...TabelaUnificada_202611_v2612231724.zip' -> '2612231724' ('' se não houver)."""
+    m = re.search(r"TabelaUnificada_\d{6}_v(\d+)\.zip", nome or "")
+    return m.group(1) if m else ""
+
+
+def situacao(nova, pacote, manifest):
+    """'nova', 'republicada' ou 'igual' em relação ao que o manifest publica."""
+    atual = manifest["competencia"]
+    if nova > atual:
+        return "nova"
+    if nova == atual and pacote and pacote > str(manifest.get("pacote") or ""):
+        return "republicada"
+    return "igual"
 
 
 def competencia_mais_nova(blob):
@@ -145,10 +166,11 @@ def baixar_zip(url, comp):
     return caminho
 
 
-def escrever_manifest(manifest, comp, base_path, delta_rel, de=None):
+def escrever_manifest(manifest, comp, base_path, delta_rel, de=None, pacote=""):
     blob = open(base_path, "rb").read()
     manifest.update({
         "competencia": comp,
+        "pacote": pacote,
         "publicadoEm": time.strftime("%Y-%m-%d"),
         "base": {
             "url": "%s/dados/sigtap_data_%s.json" % (BASE_URL, comp),
@@ -176,14 +198,18 @@ def main():
         if not m:
             raise SystemExit("nome do zip fora do padrão TabelaUnificada_AAAAMM_vX.zip")
         nova, zip_url = m.group(1), None
+        pacote = versao_pacote(os.path.basename(zip_local))
     else:
         nova, zip_url = descobrir()
+        pacote = versao_pacote(zip_url)
         zip_local = None
 
     coerente = manifest_coerente(manifest, dados_presentes())
-    if nova <= atual:
+    caso = situacao(nova, pacote, manifest)
+    if caso == "igual":
         if coerente:
-            print("nada novo: DATASUS está em %s, repo está em %s" % (nova, atual))
+            print("nada novo: DATASUS está em %s (v%s), repo está em %s (v%s)"
+                  % (nova, pacote, atual, manifest.get("pacote") or "?"))
             return
         # manifest anuncia arquivo que não existe: republica a competência atual
         print("manifest incoerente (dados/%s ausente): regerando %s" %
@@ -203,25 +229,31 @@ def main():
                     "ERRO: competência %s não está mais no DATASUS e o arquivo dela não "
                     "está no repo. Publique uma competência disponível." % atual)
             zip_local = baixar_zip(achados[atual], atual)
+            pacote = versao_pacote(achados[atual])
+        elif versao_pacote(os.path.basename(zip_local)) and m.group(1) != atual:
+            raise SystemExit("ERRO: o zip é de %s, mas o manifest precisa de %s" % (m.group(1), atual))
     else:
-        print("competência nova: %s (repo está em %s)" % (nova, atual))
+        print("competência %s: %s v%s (repo está em %s v%s)"
+              % (caso, nova, pacote, atual, manifest.get("pacote") or "?"))
         if zip_local is None:
             print("baixando", zip_url)
             zip_local = baixar_zip(zip_url, nova)
 
     saida = gerar_base(zip_local, nova)
 
+    # Republicação: o delta continua sendo contra o mês anterior, não contra si mesma.
     delta_rel, de = None, None
-    anterior = os.path.join(RAIZ, "dados", "sigtap_data_%s.json" % atual)
-    if nova != atual and os.path.exists(anterior):
+    base_delta = atual if nova != atual else (manifest.get("delta") or {}).get("de")
+    anterior = os.path.join(RAIZ, "dados", "sigtap_data_%s.json" % base_delta)
+    if base_delta and base_delta != nova and os.path.exists(anterior):
         os.makedirs(os.path.join(RAIZ, "deltas"), exist_ok=True)
-        delta_rel = "deltas/delta_%s_%s.json" % (atual, nova)
+        delta_rel = "deltas/delta_%s_%s.json" % (base_delta, nova)
         subprocess.check_call([sys.executable,
                                os.path.join(RAIZ, "scripts", "gen_delta.py"),
                                anterior, saida, os.path.join(RAIZ, delta_rel)])
-        de = atual
+        de = base_delta
 
-    escrever_manifest(manifest, nova, saida, delta_rel, de)
+    escrever_manifest(manifest, nova, saida, delta_rel, de, pacote)
 
     if os.path.dirname(zip_local) == RAIZ:
         os.remove(zip_local)  # não versionar o zip

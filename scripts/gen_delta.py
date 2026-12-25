@@ -39,11 +39,25 @@ ROTULOS = {
 }
 
 
-def val(p):
+def _num(v):
     try:
-        return float(p.get("totalHosp") or 0)
+        return float(v or 0)
     except (TypeError, ValueError):
         return 0.0
+
+
+def valores(a, b):
+    """(antes, agora) do mesmo procedimento.
+
+    Ambulatorial (SA) e hospitalar (SH+SP) são totais alternativos; `totalHosp`
+    soma os dois e dobraria o valor. Compara o hospitalar e, se ele não mudou,
+    o ambulatorial. Bases sem os campos separados usam `totalHosp`.
+    """
+    if not any(k in p for p in (a, b) for k in ("vlSH", "vlSA", "vlSP")):
+        return _num(a.get("totalHosp")), _num(b.get("totalHosp"))
+    hosp = [_num(p.get("vlSH")) + _num(p.get("vlSP")) for p in (a, b)]
+    amb = [_num(p.get("vlSA")) for p in (a, b)]
+    return tuple(hosp if abs(hosp[0] - hosp[1]) > 0.001 else amb)
 
 
 def _cids(p):
@@ -134,7 +148,7 @@ def calcular(ant_lista, nov_lista):
     for c in nov:
         if c not in ant:
             continue
-        a, b = val(ant[c]), val(nov[c])
+        a, b = valores(ant[c], nov[c])
         if abs(a - b) > 0.001:
             var = (b - a) / a if a else None
             reajustados.append({"codigo": c, "nome": nov[c]["nome"],

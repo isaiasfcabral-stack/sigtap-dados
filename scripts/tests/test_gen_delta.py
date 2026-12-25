@@ -135,5 +135,16 @@ class TestCamposLongos(unittest.TestCase):
         self.assertLess(pior, 900, "entrada de %d bytes" % pior)
 
 
+class TestValores(unittest.TestCase):
+    def test_nao_soma_ambulatorial_com_hospitalar(self):
+        d = gen_delta.calcular([proc("1", vlSH=97.44, vlSA=97.44, vlSP=0, totalHosp=194.88)],
+                               [proc("1", vlSH=100.0, vlSA=100.0, vlSP=0, totalHosp=200.0)])
+        self.assertEqual((d["reajustados"][0]["antes"], d["reajustados"][0]["agora"]), (97.44, 100.0))
+
+    def test_reajuste_so_ambulatorial(self):
+        d = gen_delta.calcular([proc("1", vlSH=50, vlSA=10, vlSP=0)], [proc("1", vlSH=50, vlSA=12, vlSP=0)])
+        self.assertEqual((d["reajustados"][0]["antes"], d["reajustados"][0]["agora"]), (10, 12))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
