@@ -1,0 +1,56 @@
+name: Atualizar base do AIH Fácil
+
+on:
+  schedule:
+    - cron: '0 17 * * *'   # todo dia às 14h de Brasília; só publica quando o DATASUS solta pacote novo
+  workflow_dispatch:
+    inputs:
+      ensaio:
+        description: 'Só gerar e conferir, sem publicar'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-aih
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Testes
+        run: python3 -m unittest discover -s scripts/aih/tests
+
+      - name: Ensaio (não publica)
+        if: inputs.ensaio
+        run: python3 scripts/aih/publicar.py --ensaio
+
+      - name: Conferir o DATASUS e publicar se houver pacote novo
+        if: ${{ !inputs.ensaio }}
+        run: python3 scripts/aih/publicar.py
+
+      - name: Trocar o manifesto
+        if: ${{ !inputs.ensaio }}
+        run: |
+          git config user.name "sigtap-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aih/manifest.json
+          if git diff --staged --quiet; then
+            echo "sem mudanças"
+          else
+            COMP=$(python3 -c "import json;print(json.load(open('aih/manifest.json'))['sigtapCompetency'])")
+            git commit -m "AIH Fácil: base SIGTAP $COMP"
+            git pull --rebase
+            git push
+          fi

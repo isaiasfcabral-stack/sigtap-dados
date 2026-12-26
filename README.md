@@ -63,3 +63,20 @@ scripts/                       <- conversor, delta e orquestrador
 
 Dados de referência obtidos da base pública do DATASUS / Ministério da Saúde.
 Este repositório não é afiliado ao Ministério da Saúde ou ao DATASUS.
+
+## Base do app AIH Fácil
+
+Pasta `aih/` e scripts em `scripts/aih/`, separados do app SIGTAP. O workflow `atualizar-aih.yml`
+roda todo dia às 14h (Brasília) e só publica quando o DATASUS solta uma competência nova ou
+republica a atual:
+
+1. baixa a base publicada e o pacote oficial, e troca só os procedimentos e vínculos com CID
+   (hospitais do CNES, municípios e CID-10 continuam os mesmos);
+2. bloqueia a publicação se o total cair mais de 10% ou se a lista de hospitais mudar;
+3. publica o arquivo numa release própria (`aih-AAAAMM-vXXXXXXXXXX`), baixa de volta e confere;
+4. só então troca `aih/manifest.json`, que é o que o app consulta.
+
+Qualquer falha deixa o workflow vermelho e o app continua com a base anterior. Para testar sem
+publicar: **Actions → Atualizar base do AIH Fácil → Run workflow → ensaio**.
+
+`scripts/aih/` é cópia de `DataPipeline/` do projeto AIH Fácil: mude nos dois lugares.

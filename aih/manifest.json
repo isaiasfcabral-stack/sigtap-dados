@@ -8,5 +8,6 @@
   "schemaVersion": 1,
   "sha256": "28df15408887f5ad879778a2bf03b6f5192ba366649c91442274fbb69c401ae3",
   "sigtapCompetency": "202611",
+  "sigtapPackage": "TabelaUnificada_202611_v0.zip",
   "sigtapSHA256": "20b83ff9e886df4322c7cf91dbfcbfc67d2909ea74f6c395047df702c6bcf988"
 }
