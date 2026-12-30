@@ -1,22 +1,23 @@
 {
- "competencia": "202611",
- "publicadoEm": "2026-12-25",
+ "competencia": "202612",
+ "publicadoEm": "2026-12-30",
  "base": {
-  "url": "https://isaiasfcabral-stack.github.io/sigtap-dados/dados/sigtap_data_202611.json",
-  "sha256": "e99f7275cc2a5755455009885cf9297bf1ac96aaa50fca80f271a58994feb4d1",
-  "bytes": 20515668,
-  "itens": 5068
+  "url": "https://isaiasfcabral-stack.github.io/sigtap-dados/dados/sigtap_data_202612.json",
+  "sha256": "989557669b033dde53695f2254cb09f4fb43f19b50573548649a9ca7a9e87629",
+  "bytes": 20691142,
+  "itens": 5101
  },
  "delta": {
-  "url": "https://isaiasfcabral-stack.github.io/sigtap-dados/deltas/delta_202610_202611.json",
-  "de": "202610",
-  "para": "202611"
+  "url": "https://isaiasfcabral-stack.github.io/sigtap-dados/deltas/delta_202611_202612.json",
+  "de": "202611",
+  "para": "202612"
  },
  "historico": [
   "202608",
   "202609",
   "202610",
-  "202611"
+  "202611",
+  "202612"
  ],
- "pacote": "2612231724"
+ "pacote": "2612301454"
 }

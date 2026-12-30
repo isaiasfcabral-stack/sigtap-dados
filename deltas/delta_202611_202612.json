@@ -1,0 +1,871 @@
+{
+ "de": "202611",
+ "para": "202612",
+ "resumo": {
+  "incluidos": 33,
+  "excluidos": 0,
+  "reajustados": 1,
+  "alterados": 47
+ },
+ "incluidos": [
+  {
+   "codigo": "0304050377",
+   "nome": "TERAPIA ANTINEOPLÁSICA SISTÊMICA ADJUVANTE DO CÂNCER DE MAMA PRECOCE RECEPTOR HORMONAL POSITIVO E HER-2 NEGATIVO COM INIBIDOR DE CDK 4/6"
+  },
+  {
+   "codigo": "0604290098",
+   "nome": "PASIREOTIDA 20 MG PÓ PARA SUSPENSÃO INJETÁVEL (POR FRASCO-AMPOLA)"
+  },
+  {
+   "codigo": "0604290101",
+   "nome": "PASIREOTIDA 40 MG PÓ PARA SUSPENSÃO INJETÁVEL (POR FRASCO-AMPOLA)"
+  },
+  {
+   "codigo": "0604290110",
+   "nome": "PASIREOTIDA 60 MG PÓ PARA SUSPENSÃO INJETÁVEL (POR FRASCO-AMPOLA)"
+  },
+  {
+   "codigo": "0605010013",
+   "nome": "TRASTUZUMABE ENTANSINA"
+  },
+  {
+   "codigo": "0605010102",
+   "nome": "ABEMACICLIBE 150MG (POR COMPRIMIDO)"
+  },
+  {
+   "codigo": "0605010110",
+   "nome": "ABEMACICLIBE 100 MG (POR COMPRIMIDO)"
+  },
+  {
+   "codigo": "0605010129",
+   "nome": "ABEMACICLIBE 50 MG (POR COMPRIMIDO)"
+  },
+  {
+   "codigo": "0907010032",
+   "nome": "OCI TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM RESTAURAÇÃO I"
+  },
+  {
+   "codigo": "0907010040",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM RESTAURAÇÃO II"
+  },
+  {
+   "codigo": "0907010059",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM RESTAURAÇÃO III"
+  },
+  {
+   "codigo": "0907010067",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM RESTAURAÇÃO IV"
+  },
+  {
+   "codigo": "0907010075",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL I"
+  },
+  {
+   "codigo": "0907010083",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL II"
+  },
+  {
+   "codigo": "0907010091",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL III"
+  },
+  {
+   "codigo": "0907010105",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL IV"
+  },
+  {
+   "codigo": "0907010113",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL I"
+  },
+  {
+   "codigo": "0907010121",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL II"
+  },
+  {
+   "codigo": "0907010130",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL III"
+  },
+  {
+   "codigo": "0907010148",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO UNIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL IV"
+  },
+  {
+   "codigo": "0907010156",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM RESTAURAÇÃO I"
+  },
+  {
+   "codigo": "0907010164",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM RESTAURAÇÃO II"
+  },
+  {
+   "codigo": "0907010172",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM RESTAURAÇÃO III"
+  },
+  {
+   "codigo": "0907010180",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM RESTAURAÇÃO IV"
+  },
+  {
+   "codigo": "0907010199",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL I"
+  },
+  {
+   "codigo": "0907010202",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL II"
+  },
+  {
+   "codigo": "0907010210",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL III"
+  },
+  {
+   "codigo": "0907010229",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA EM FLUXO DIGITAL IV"
+  },
+  {
+   "codigo": "0907010237",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL I"
+  },
+  {
+   "codigo": "0907010245",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL II"
+  },
+  {
+   "codigo": "0907010253",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL III"
+  },
+  {
+   "codigo": "0907010261",
+   "nome": "OCI - TRATAMENTO ENDODÔNTICO BI OU MULTIRRADICULAR COM REABILITAÇÃO DENTÁRIA NO MODELO CONVENCIONAL IV"
+  },
+  {
+   "codigo": "0907010270",
+   "nome": "OCI - ATENÇÃO INTEGRAL AO DIAGNÓSTICO DO CÂNCER DE BOCA (LÁBIO, CAVIDADE ORAL E OROFARINGE VISÍVEL)"
+  }
+ ],
+ "excluidos": [],
+ "reajustados": [
+  {
+   "codigo": "0304050350",
+   "nome": "TERAPIA ANTINEOPLÁSICA SISTÊMICA DO CÂNCER DE MAMAHER-2 POSITIVO OPERADO EM ESTÁDIO III E COM DOENÇA RESIDUAL (ADJUVANTE)",
+   "antes": 34.1,
+   "agora": 140.77,
+   "variacao": 3.1282
+  }
+ ],
+ "alterados": [
+  {
+   "codigo": "0201010020",
+   "nome": "BIOPSIA / PUNCAO DE TUMOR SUPERFICIAL DA PELE",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-C / BPA-I / AIH-S",
+     "agora": "BPA-C / BPA-I / AIH-S / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010194",
+   "nome": "BIOPSIA DE FARINGE/LARINGE",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-I / AIH-E",
+     "agora": "BPA-I / AIH-E / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010232",
+   "nome": "BIÓPSIA DE GLÂNDULA SALIVAR",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-I / AIH-E / e-SUS",
+     "agora": "BPA-I / AIH-E / APAC-S / e-SUS"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010267",
+   "nome": "BIOPSIA DE LESAO DE PARTES MOLES (POR AGULHA / CEU ABERTO)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-I / AIH-P",
+     "agora": "BPA-I / AIH-P / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010348",
+   "nome": "BIÓPSIA DE OSSO DO CRÂNIO E DA FACE",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-C / BPA-I / AIH-S",
+     "agora": "BPA-C / BPA-I / AIH-S / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010526",
+   "nome": "BIÓPSIA DOS TECIDOS MOLES DA BOCA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-I / AIH-E / e-SUS",
+     "agora": "BPA-I / AIH-E / APAC-S / e-SUS"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010542",
+   "nome": "BIOPSIA PERCUTÂNEA ORIENTADA POR TOMOGRAFIA COMPUTADORIZADA / ULTRASSONOGRAFIA / RESSONÂNCIA MAGNÉTICA / RAIO X",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-I / AIH-E",
+     "agora": "BPA-I / AIH-E / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0213010739",
+   "nome": "TESTE DE BIOLOGIA MOLECULAR PARA HANSENÍASE.",
+   "mudancas": [
+    {
+     "campo": "cid",
+     "rotulo": "CID",
+     "antes": "1 CID",
+     "agora": "9 CID",
+     "detalhe": "+A300, A301, A302, A303, A304…"
+    },
+    {
+     "campo": "descricao",
+     "rotulo": "Descrição",
+     "antes": "TESTE DE BIOLOGIA MOLECULAR DE REAÇÃO EM CADEIA DA POLIMERASE EM TEMPO REAL (QPCR), PARA DETECÇÃO QUALITATIVA DE MARCADORES ESPECÍFICOS DE MATERIAL GENÉTICO DE MYCOBACTERIUM LEPRAE EM AMOSTRAS DE BIÓPSIA DE PELE OU DE NERVOS DE FORMA COMPL…",
+     "agora": "TESTE DE BIOLOGIA MOLECULAR DE REAÇÃO EM CADEIA DA POLIMERASE EM TEMPO REAL (QPCR), PARA DETECÇÃO QUALITATIVA DE MARCADORES ESPECÍFICOS DE MATERIAL GENÉTICO DE MYCOBACTERIUM LEPRAE EM AMOSTRAS DE RASPADO INTRADÉRMICO OU BIÓPSIA DE PELE OU …"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020088",
+   "nome": "RETRATAMENTO ENDODÔNTICO EM DENTE PERMANENTE BI-RADICULAR",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "12 itens",
+     "detalhe": "+0907010156 - OCI - TRATAMENTO ENDODÔNTI…, 0907010164 - OCI - TRATAMENTO ENDODÔNTI…, 0907010172 - OCI - TRATAMENTO ENDODÔNTI…, 0907010180 - OCI - TRATAMENTO ENDODÔNTI…, 0907010199 - OCI - TRATAMENTO ENDODÔNTI……"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-C / BPA-I / AIH-E",
+     "agora": "BPA-C / BPA-I / AIH-E / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020096",
+   "nome": "RETRATAMENTO ENDODÔNTICO EM DENTE PERMANENTE COM 3 OU MAIS RAÍZES",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "11 itens",
+     "detalhe": "+0907010156 - OCI - TRATAMENTO ENDODÔNTI…, 0907010164 - OCI - TRATAMENTO ENDODÔNTI…, 0907010172 - OCI - TRATAMENTO ENDODÔNTI…, 0907010180 - OCI - TRATAMENTO ENDODÔNTI…, 0907010199 - OCI - TRATAMENTO ENDODÔNTI……"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-C / BPA-I / AIH-E",
+     "agora": "BPA-C / BPA-I / AIH-E / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020100",
+   "nome": "RETRATAMENTO ENDODÔNTICO EM DENTE PERMANENTE UNI-RADICULAR",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "12 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-C / BPA-I / AIH-E",
+     "agora": "BPA-C / BPA-I / AIH-E / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020118",
+   "nome": "SELAMENTO DE PERFURAÇÃO RADICULAR",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "24 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-C / BPA-I / AIH-E",
+     "agora": "BPA-C / BPA-I / AIH-E / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0605010030",
+   "nome": "MESILATO DE IMATINIBE 100 MG (POR COMPRIMIDO)",
+   "mudancas": [
+    {
+     "campo": "habilitacao",
+     "rotulo": "Habilitação",
+     "antes": "1706 / 1707 / 1712 / 1716",
+     "agora": "1706 / 1707 / 1709 / 1712 / 1713 / 1716",
+     "detalhe": "+1709, 1713"
+    },
+    {
+     "campo": "idadeMin",
+     "rotulo": "Idade mínima",
+     "antes": 18,
+     "agora": 0
+    }
+   ]
+  },
+  {
+   "codigo": "0605010080",
+   "nome": "MESILATO DE IMATINIBE 400 MG (POR COMPRIMIDO)",
+   "mudancas": [
+    {
+     "campo": "habilitacao",
+     "rotulo": "Habilitação",
+     "antes": "1706 / 1707 / 1712 / 1716",
+     "agora": "1706 / 1707 / 1709 / 1712 / 1713 / 1716",
+     "detalhe": "+1709, 1713"
+    },
+    {
+     "campo": "idadeMin",
+     "rotulo": "Idade mínima",
+     "antes": 18,
+     "agora": 0
+    }
+   ]
+  },
+  {
+   "codigo": "0701070056",
+   "nome": "COROA PROVISORIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "16 itens",
+     "detalhe": "+0907010075 - OCI - TRATAMENTO ENDODÔNTI…, 0907010083 - OCI - TRATAMENTO ENDODÔNTI…, 0907010091 - OCI - TRATAMENTO ENDODÔNTI…, 0907010105 - OCI - TRATAMENTO ENDODÔNTI…, 0907010113 - OCI - TRATAMENTO ENDODÔNTI……"
+    },
+    {
+     "campo": "registro",
+     "rotulo": "Registro",
+     "antes": "BPA-I",
+     "agora": "BPA-I / APAC-S"
+    }
+   ]
+  },
+  {
+   "codigo": "0907010016",
+   "nome": "OCI - ATENÇÃO EM SAÚDE BUCAL NA ATENÇÃO ESPECIALIZADA PARA MULHERES EM SITUAÇÃO DE VIOLÊNCIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "41 itens",
+     "agora": "40 itens",
+     "detalhe": "−0301010048 - CONSULTA DE PROFISSIONAIS …"
+    },
+    {
+     "campo": "obrigatoria",
+     "rotulo": "Obrigatórias",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0301010048 - CONSULTA DE PROFISSIONAIS …"
+    }
+   ]
+  },
+  {
+   "codigo": "0907010024",
+   "nome": "OCI- REABILITAÇÃO PROTÉTICA EM SAÚDE BUCAL NA ATENÇÃO ESPECIALIZADA PARA MULHERES EM SITUAÇÃO DE VIOLÊNCIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "49 itens",
+     "agora": "48 itens",
+     "detalhe": "−0301010048 - CONSULTA DE PROFISSIONAIS …"
+    },
+    {
+     "campo": "obrigatoria",
+     "rotulo": "Obrigatórias",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0301010048 - CONSULTA DE PROFISSIONAIS …"
+    }
+   ]
+  },
+  {
+   "codigo": "0101020090",
+   "nome": "SELAMENTO PROVISÓRIO DE CAVIDADE DENTÁRIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "24 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0201010372",
+   "nome": "BIOPSIA DE PELE E PARTES MOLES",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "1 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    }
+   ]
+  },
+  {
+   "codigo": "0203010035",
+   "nome": "EXAME DE CITOLOGIA (EXCETO CERVICO-VAGINAL E DE MAMA)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "2 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    }
+   ]
+  },
+  {
+   "codigo": "0203020030",
+   "nome": "EXAME ANATOMO-PATOLÓGICO PARA CONGELAMENTO / PARAFINA POR PEÇA CIRURGICA OU POR BIOPSIA (EXCETO COLO UTERINO E MAMA)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "9 itens",
+     "agora": "10 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    }
+   ]
+  },
+  {
+   "codigo": "0203020049",
+   "nome": "IMUNOHISTOQUIMICA DE NEOPLASIAS MALIGNAS (POR MARCADOR)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "2 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    }
+   ]
+  },
+  {
+   "codigo": "0204010160",
+   "nome": "RADIOGRAFIA OCLUSAL",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "2 itens",
+     "agora": "26 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0204010179",
+   "nome": "RADIOGRAFIA PANORAMICA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "2 itens",
+     "agora": "26 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0204010209",
+   "nome": "TELERADIOGRAFIA COM TRACADOS E SEM TRACADOS",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "2 itens",
+     "agora": "26 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0204010217",
+   "nome": "RADIOGRAFIA INTERPROXIMAL (BITE WING)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "2 itens",
+     "agora": "26 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0204010225",
+   "nome": "RADIOGRAFIA PERIAPICAL",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "2 itens",
+     "agora": "26 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0206010044",
+   "nome": "TOMOGRAFIA COMPUTADORIZADA DE FACE / SEIOS DA FACE / ARTICULACOES TEMPORO-MANDIBULARES",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "4 itens",
+     "agora": "28 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0301010048",
+   "nome": "CONSULTA DE PROFISSIONAIS DE NIVEL SUPERIOR NA ATENÇÃO ESPECIALIZADA (EXCETO MÉDICO)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "7 itens",
+     "agora": "5 itens",
+     "detalhe": "−0907010016 - OCI - ATENÇÃO EM SAÚDE BUC…, 0907010024 - OCI- REABILITAÇÃO PROTÉTIC…"
+    }
+   ]
+  },
+  {
+   "codigo": "0301010315",
+   "nome": "TELECONSULTA POR PROFISSIONAIS DE NÍVEL SUPERIOR NA ATENÇÃO ESPECIALIZADA (EXCETO MÉDICO)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "5 itens",
+     "agora": "6 itens",
+     "detalhe": "+0907010270 - OCI - ATENÇÃO INTEGRAL AO …"
+    }
+   ]
+  },
+  {
+   "codigo": "0304020451",
+   "nome": "TERAPIA ANTINEOPLÁSICA SISTÊMICA DO CÂNCER DE MAMA AVANÇADO COM INIBIDOR CDK 4/6  1ª LINHA",
+   "mudancas": [
+    {
+     "campo": "incompativel",
+     "rotulo": "Incompatíveis",
+     "antes": "11 itens",
+     "agora": "12 itens",
+     "detalhe": "+0304050377 - TERAPIA ANTINEOPLÁSICA SIS…"
+    }
+   ]
+  },
+  {
+   "codigo": "0304020460",
+   "nome": "TERAPIA ANTINEOPLÁSICA SISTÊMICA DO CÂNCER DE MAMA AVANÇADO COM INIBIDOR CDK 4/6  2ª LINHA",
+   "mudancas": [
+    {
+     "campo": "incompativel",
+     "rotulo": "Incompatíveis",
+     "antes": "11 itens",
+     "agora": "12 itens",
+     "detalhe": "+0304050377 - TERAPIA ANTINEOPLÁSICA SIS…"
+    }
+   ]
+  },
+  {
+   "codigo": "0304050113",
+   "nome": "HORMONIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁDIO III",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "118 itens",
+     "agora": "119 itens",
+     "detalhe": "+0304050377 - TERAPIA ANTINEOPLÁSICA SIS…"
+    }
+   ]
+  },
+  {
+   "codigo": "0304050121",
+   "nome": "HORMONIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁDIO II",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "117 itens",
+     "agora": "118 itens",
+     "detalhe": "+0304050377 - TERAPIA ANTINEOPLÁSICA SIS…"
+    }
+   ]
+  },
+  {
+   "codigo": "0304050350",
+   "nome": "TERAPIA ANTINEOPLÁSICA SISTÊMICA DO CÂNCER DE MAMAHER-2 POSITIVO OPERADO EM ESTÁDIO III E COM DOENÇA RESIDUAL (ADJUVANTE)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "2 itens",
+     "detalhe": "+0605010013 - TRASTUZUMABE ENTANSINA"
+    }
+   ]
+  },
+  {
+   "codigo": "0307010031",
+   "nome": "RESTAURAÇÃO DE DENTE PERMANENTE ANTERIOR COM RESINA COMPOSTA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "5 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…"
+    }
+   ]
+  },
+  {
+   "codigo": "0307010120",
+   "nome": "RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM RESINA COMPOSTA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "9 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010156 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020010",
+   "nome": "ACESSO A POLPA DENTARIA E MEDICACAO (POR DENTE)",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "24 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020029",
+   "nome": "CURATIVO DE DEMORA C/ OU S/ PREPARO BIOMECANICO",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "",
+     "agora": "24 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020045",
+   "nome": "TRATAMENTO ENDODÔNTICO DE DENTE PERMANENTE BIRRADICULAR",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "13 itens",
+     "detalhe": "+0907010156 - OCI - TRATAMENTO ENDODÔNTI…, 0907010164 - OCI - TRATAMENTO ENDODÔNTI…, 0907010172 - OCI - TRATAMENTO ENDODÔNTI…, 0907010180 - OCI - TRATAMENTO ENDODÔNTI…, 0907010199 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020053",
+   "nome": "TRATAMENTO ENDODÔNTICO DE DENTE PERMANENTE COM TRÊS OU MAIS RAÍZES",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "13 itens",
+     "detalhe": "+0907010156 - OCI - TRATAMENTO ENDODÔNTI…, 0907010164 - OCI - TRATAMENTO ENDODÔNTI…, 0907010172 - OCI - TRATAMENTO ENDODÔNTI…, 0907010180 - OCI - TRATAMENTO ENDODÔNTI…, 0907010199 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307020061",
+   "nome": "TRATAMENTO ENDODÔNTICO DE DENTE PERMANENTE UNIRRADICULAR",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "13 itens",
+     "detalhe": "+0907010032 - OCI TRATAMENTO ENDODÔNTICO…, 0907010040 - OCI - TRATAMENTO ENDODÔNTI…, 0907010059 - OCI - TRATAMENTO ENDODÔNTI…, 0907010067 - OCI - TRATAMENTO ENDODÔNTI…, 0907010075 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307040070",
+   "nome": "MOLDAGEM DENTO-GENGIVAL P/ CONSTRUCAO DE PROTESE DENTARIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "9 itens",
+     "detalhe": "+0907010075 - OCI - TRATAMENTO ENDODÔNTI…, 0907010083 - OCI - TRATAMENTO ENDODÔNTI…, 0907010091 - OCI - TRATAMENTO ENDODÔNTI…, 0907010105 - OCI - TRATAMENTO ENDODÔNTI…, 0907010199 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307040089",
+   "nome": "REEMBASAMENTO E CONSERTO DE PROTESE DENTARIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "17 itens",
+     "detalhe": "+0907010075 - OCI - TRATAMENTO ENDODÔNTI…, 0907010083 - OCI - TRATAMENTO ENDODÔNTI…, 0907010091 - OCI - TRATAMENTO ENDODÔNTI…, 0907010105 - OCI - TRATAMENTO ENDODÔNTI…, 0907010113 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307040135",
+   "nome": "CIMENTAÇÃO DE PRÓTESE DENTÁRIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "17 itens",
+     "detalhe": "+0907010075 - OCI - TRATAMENTO ENDODÔNTI…, 0907010083 - OCI - TRATAMENTO ENDODÔNTI…, 0907010091 - OCI - TRATAMENTO ENDODÔNTI…, 0907010105 - OCI - TRATAMENTO ENDODÔNTI…, 0907010113 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307040143",
+   "nome": "ADAPTAÇÃO DE PRÓTESE DENTÁRIA",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "17 itens",
+     "detalhe": "+0907010075 - OCI - TRATAMENTO ENDODÔNTI…, 0907010083 - OCI - TRATAMENTO ENDODÔNTI…, 0907010091 - OCI - TRATAMENTO ENDODÔNTI…, 0907010105 - OCI - TRATAMENTO ENDODÔNTI…, 0907010113 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  },
+  {
+   "codigo": "0307040151",
+   "nome": "AJUSTE OCLUSAL",
+   "mudancas": [
+    {
+     "campo": "compativel",
+     "rotulo": "Compatíveis",
+     "antes": "1 itens",
+     "agora": "17 itens",
+     "detalhe": "+0907010075 - OCI - TRATAMENTO ENDODÔNTI…, 0907010083 - OCI - TRATAMENTO ENDODÔNTI…, 0907010091 - OCI - TRATAMENTO ENDODÔNTI…, 0907010105 - OCI - TRATAMENTO ENDODÔNTI…, 0907010113 - OCI - TRATAMENTO ENDODÔNTI……"
+    }
+   ]
+  }
+ ]
+}
