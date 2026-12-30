@@ -1,13 +1,13 @@
 {
-  "bytes": 88551424,
+  "bytes": 88580096,
   "cidVersion": "V2007",
   "cnesVersion": "2026-08-01",
-  "databaseURL": "https://github.com/isaiasfcabral-stack/sigtap-dados/releases/download/aih-202611-v2612231724/reference.sqlite",
-  "generatedAt": "2026-12-26T22:58:21Z",
-  "procedureCount": 5068,
+  "databaseURL": "https://github.com/isaiasfcabral-stack/sigtap-dados/releases/download/aih-202612-v2612301454/reference.sqlite",
+  "generatedAt": "2026-12-30T23:33:35Z",
+  "procedureCount": 5101,
   "schemaVersion": 1,
-  "sha256": "1e9a9fb9b9e90a335df051073e6341d6a5c066fde7f2223277fd522d0f1349cd",
-  "sigtapCompetency": "202611",
-  "sigtapPackage": "TabelaUnificada_202611_v2612231724.zip",
-  "sigtapSHA256": "20b83ff9e886df4322c7cf91dbfcbfc67d2909ea74f6c395047df702c6bcf988"
+  "sha256": "df9fbd46ea62a99d8ef3f4e223d1934ea58243d1e704d5de8c0af3b62fcac555",
+  "sigtapCompetency": "202612",
+  "sigtapPackage": "TabelaUnificada_202612_v2612301454.zip",
+  "sigtapSHA256": "fe4653defbb1abf2d4cc9a94c3662cef11609f343648eaa610c8c1bbc177eec3"
 }
