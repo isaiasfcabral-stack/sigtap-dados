@@ -253,6 +253,10 @@ def main():
                                anterior, saida, os.path.join(RAIZ, delta_rel)])
         de = base_delta
 
+    # recorte usado pelo LME Pronto (só o subgrupo 0604)
+    subprocess.check_call([sys.executable, os.path.join(RAIZ, "scripts", "lme_base.py"),
+                           saida, os.path.join(RAIZ, "lme", "base.json")])
+
     escrever_manifest(manifest, nova, saida, delta_rel, de, pacote)
 
     if os.path.dirname(zip_local) == RAIZ:
